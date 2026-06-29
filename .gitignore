@@ -1,0 +1,7 @@
+shop_dbt/target/
+shop_dbt/logs/
+shop_dbt/dbt_packages/
+.venv/
+*.pyc
+__pycache__/
+.DS_Store
